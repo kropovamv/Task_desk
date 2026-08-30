@@ -7,7 +7,7 @@ import static com.codeborne.selenide.Selenide.sleep;
 
 public class AdCreationPage extends BasePage {
 
-    // === ЛОКАТОРЫ ===
+    // === ЛОКАТОРЫ страницы===
     private final SelenideElement titleInput = findByCss("input[name='name']");
     private final SelenideElement descriptionTextarea = findByCss("textarea[name='description']");
     private final SelenideElement priceInput = findByCss("input[name='price']");

@@ -12,7 +12,7 @@ public class CommonSteps {
     private final MainPage mainPage = new MainPage();
     private final AuthModalPage authModal = new AuthModalPage();
 
-    // Используем существующий аккаунт
+    // Используем существующий аккаунт клиента
     private static final String EXISTING_EMAIL = "fff@mail.ru";
     private static final String EXISTING_PASSWORD = "fff";
 

@@ -1,3 +1,4 @@
+# Удаляем
 Feature: Удаление объявления
   As a registered user
   I want to delete my ads

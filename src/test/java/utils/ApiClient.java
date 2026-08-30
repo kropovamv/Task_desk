@@ -5,7 +5,7 @@ import io.restassured.response.Response;
 
 import java.util.HashMap;
 import java.util.Map;
-
+// клиент
 public class ApiClient {
 
     private static final String BASE_URL = "https://qa-desk.education-services.ru";

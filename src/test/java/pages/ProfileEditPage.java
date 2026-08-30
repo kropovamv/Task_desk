@@ -6,7 +6,7 @@ import static com.codeborne.selenide.Condition.visible;
 
 public class ProfileEditPage extends BasePage {
 
-    // Локаторы для страницы редактирования профиля
+    // Локаторы для страницы для редактирования профиля
     private final SelenideElement nameInput = findByCss("input[name='name']");
     private final SelenideElement saveButton = findByXpath("//button[contains(text(), 'Сохранить')]");
     private final SelenideElement avatarIcon = findByCss("svg.svgSmall");

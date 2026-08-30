@@ -12,6 +12,7 @@ import static com.codeborne.selenide.Selenide.sleep;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+// Шаги удаления
 public class AdDeleteSteps {
 
     private final MainPage mainPage = new MainPage();

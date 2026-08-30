@@ -7,7 +7,7 @@ import static com.codeborne.selenide.Selenide.sleep;
 
 public class AdDeletePage extends BasePage {
 
-    // Кнопка "Удалить" на странице объявления
+    // Кнопка "Удалить" на странице объявления сайта
     private final SelenideElement deleteButton = findByXpath("//button[contains(text(), 'Удалить')]");
 
     public void clickDelete() {

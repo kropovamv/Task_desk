@@ -9,6 +9,7 @@ import utils.TestDataGenerator;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+// Шаги создания
 public class AdCreationSteps {
 
     private final MainPage mainPage = new MainPage();
