@@ -11,6 +11,7 @@ import utils.TestDataGenerator;
 import static com.codeborne.selenide.Selenide.sleep;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+// Редактирование
 public class AdEditSteps {
 
     private final MainPage mainPage = new MainPage();

@@ -1,3 +1,4 @@
+# Регистрируем
 Feature: Регистрация пользователя
   As a new user
   I want to register on the site

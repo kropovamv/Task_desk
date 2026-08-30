@@ -12,7 +12,7 @@ public class Hooks {
 
     @Before
     public void setUp() {
-        Configuration.browser = "firefox";
+        Configuration.browser = "firefox"; // браузер
         Configuration.headless = false;
         Configuration.timeout = 10000;
         Configuration.browserSize = "1920x1080";

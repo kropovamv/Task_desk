@@ -1,3 +1,4 @@
+# Авторизуем
 Feature: Авторизация пользователя
   As a registered user
   I want to login to the site

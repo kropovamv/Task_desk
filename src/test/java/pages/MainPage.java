@@ -126,7 +126,7 @@ public class MainPage extends BasePage {
                     }
                 }
 
-                // Ищем кнопку ">" (следующая страница)
+                // Ищем кнопку ">" (следующая страница) (листаем)
                 SelenideElement nextButton = null;
                 try {
                     // Ищем кнопку с текстом ">"

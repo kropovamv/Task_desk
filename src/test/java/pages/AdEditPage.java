@@ -8,7 +8,7 @@ import static com.codeborne.selenide.Selenide.sleep;
 public class AdEditPage extends BasePage {
 
     // === ЛОКАТОРЫ ===
-    // Локатор для кнопки редактирования
+    // Локаторы для кнопки редактирования, сохранения
     private final SelenideElement editButton = findByXpath("//button[contains(text(), 'Редактировать объявление')]");
 
     private final SelenideElement titleInput = findByCss("input[name='name']");

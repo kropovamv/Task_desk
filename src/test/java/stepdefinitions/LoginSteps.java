@@ -37,7 +37,7 @@ public class LoginSteps {
 
     @Then("I should see an error message")
     public void verifyErrorMessage() {
-        // Проверяем, что пользователь НЕ залогинился
+        // Проверяем, что пользователь не залогинился
         boolean isLoggedIn = mainPage.isUserLoggedIn();
         assertFalse(isLoggedIn, "User should not be logged in with invalid credentials");
 

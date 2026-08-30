@@ -7,7 +7,7 @@ import static com.codeborne.selenide.Selenide.sleep;
 
 public class AuthModalPage extends BasePage {
 
-    // === ЛОКАТОРЫ ДЛЯ ОТКРЫТИЯ МОДАЛЬНОГО ОКНА ===
+    // === ЛОКАТОР ДЛЯ ОТКРЫТИЯ МОДАЛЬНОГО ОКНА ===
     private final SelenideElement loginButton = findByXpath("//button[contains(text(), 'Вход и регистрация')]");
 
     // === ЛОКАТОРЫ ДЛЯ ВХОДА ===

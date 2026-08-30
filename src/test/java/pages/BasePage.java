@@ -10,7 +10,7 @@ public abstract class BasePage {
 
     private static final String BASE_URL = "https://qa-desk.education-services.ru";
 
-    // Открыть главную страницу
+    // Открыть главную страницу сайта
     public void openMainPage() {
         open(BASE_URL);
     }

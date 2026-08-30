@@ -2,6 +2,7 @@ package utils;
 
 import java.util.UUID;
 
+// Генератор данных
 public class TestDataGenerator {
 
     private static final String EMAIL_DOMAIN = "@test.com";
